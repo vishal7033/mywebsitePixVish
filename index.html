@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VishPix</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <main>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="navigation">
+            <h2 title="Me $ website combine name">PixVish</h2>
+            <div class="center">
+                <div class="dropdown">
+                    <a href="#">crop </a>
+                    <div class="dropdown-content">
+                        <a href="#">Crop 1</a>
+                        <a href="#">Crop 2</a>
+                        <a href="#">Crop 3</a>
+                    </div>
+                </div>
+
+                <div class="dropdown">
+                    <a href="#">change-background </a>
+                    <div class="dropdown-content">
+                        <a href="#" id="bg1">BG 1</a>
+                        <a href="#" id="bg2">BG 2</a>
+                        <a href="#" id="bg3">BG 3</a>
+                        <label style="display:block; padding:8px; cursor:pointer;">
+                            <input type="color" id="bgColorPicker" style="margin-left:10px; cursor:pointer;">
+                        </label>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="#" id="documentBtn">Document</a>
+                    <div class="dropdown-content" id="documentMenu">
+                        <!-- JS se items add honge -->
+                    </div>
+                </div>
+
+
+                <div class="dropdown">
+                    <a href="#" id="servicesBtn">Services </a>
+                    <div class="dropdown-content" id="servicesMenu">
+                        <!-- JS se items add honge -->
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="#">contact us </a>
+                    <div class="dropdown-content">
+                        <a href="mailto:aryank99730@gmail.com">Email</a>
+                        <a href="https://wa.me/7321944527">Phone</a>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar">
+                <button id="LoginBtn">Login</button>
+                <button id="SignBtn">Sign In</button>
+            </div>
+            <div class="menu-icon" id="menuIcon">☰</div>
+            <div class="menu-dropdown" id="menuDropdown">
+                <button id="LoginBtnMobile">Login</button>
+                <button id="SignBtnMobile">Sign In</button>
+            </div>
+        </div>
+
+        <div class="photo">
+            <img id="preview" src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png"
+                alt="blank">
+            <div class="drop" id="dropBtn">Drop Here ⬇</div>
+            <div class="drop-content" id="dropContent">
+                <button id="chooseGallery">Choose from Gallery</button>
+                <button id="chooseDrive">Choose from Drive</button>
+                <button id="chooseDropbox">Choose from Dropbox</button>
+            </div>
+
+            <div class="overlay-text" id="overlayText">Requesting...</div>
+            <div class="loading" id="loadingText">Loading...</div>
+
+            <div class="actions" id="actionButtons">
+                <button id="downloadBtn">Download</button>
+                <button id="cancelBtn">Cancel</button>
+            </div>
+        </div>
+
+        <div class="overlay" id="overlay"></div>
+
+        <form id="LoginForm" class="form-box">
+            <h3>Login here</h3>
+            <label>Email</label>
+            <input type="text" id="loginEmail" placeholder="Email" required>
+            <label>Password</label>
+            <input type="password" id="loginPass" placeholder="Password" required>
+            <input type="submit" value="Login">
+        </form>
+
+        <form id="signupForm" class="form-box">
+            <h3>Create Account</h3>
+            <label>Name :</label>
+            <input type="text" id="signName" placeholder="Name" required>
+            <label>Email :</label>
+            <input type="text" id="signEmail" placeholder="Email" required>
+            <label>Password :</label>
+            <input type="password" id="signPass" placeholder="Password" required>
+            <label>Confirm password :</label>
+            <input type="password" id="signCpass" placeholder="Confirm password" required>
+            <input type="submit" value="Sign Up">
+        </form>
+    </main>
+
+        <!-- Profile Section -->
+        <section class="profile">
+            <div class="profile-content">
+                <img src="WhatsApp Image 2025-09-23 at 10.40.57 AM.jpeg" alt="Profile">
+                <h1>Vishal Kumar</h1>
+                <p>Full Stack Developer | Tech Enthusiast 🚀</p>
+            </div>
+        </section>
+
+        <!--Content Section -->
+        <section class="content">
+            <div class="text-block">🚀 Welcome to My Digital Space</div>
+            <div class="text-block">⚡Transform Ordinary Images into Stunning Visuals</div>
+            <div class="text-block">🚀 Enhance Image Quality with a Single Click</div>
+            <div class="text-block">🔥 Bring Your Images to Life</div>
+            <div class="text-block">✨ Upgrade Your Pictures: Enhance & Sharpen</div>
+        </section>
+
+        <!--Form Section -->
+        <section class="form-section">
+            <h2>Submit Your Problem</h2>
+            <form id="problemForm">
+                <input type="text" id="name" placeholder="Enter your name" required>
+                <textarea id="problem" placeholder="Describe your problem..." required></textarea>
+                <button type="submit">Submit</button>
+                <div class="success-message" id="successMsg">✅ Problem Submitted Successfully!</div>
+            </form>
+        </section>
+    
+    <div class="page2">
+        <div class="scroll-container">
+            <div class="feature">
+                <div class="featureText">
+                    <h2>★Features / Tools</h2>
+                    <p>✦Instantly improve photo clarity and colors with AI-powered enhancement.</p>
+                    <p>✦Remove image backgrounds quickly and precisely in one click.</p>
+                    <p>✦Easily erase unwanted objects for a clean, professional photo.</p>
+                    <p>✦Transform your images with smart, stylish AI-powered filters.</p>
+                </div>
+                <!-- <h3>2.Features / Tools</h3> -->
+                <div class="scroll-images">
+                    <!-- 1st set -->
+                    <img src="image1.jpg" alt="">
+                    <img src="imge 2.webp" alt="">
+                    <img src="image 3.png" alt="">
+                    <img src="image 4.jpg" alt="">
+                    <img src="image 5.jpg" alt="">
+                    <img src="image 6.jpg" alt="">
+                    <!-- Duplicate set for smooth loop -->
+                    <img src="image1.jpg" alt="">
+                    <img src="imge 2.webp" alt="">
+                    <img src="image 3.png" alt="">
+                    <img src="image 4.jpg" alt="">
+                    <img src="image 5.jpg" alt="">
+                    <img src="image 6.jpg" alt="">
+                </div>
+                <div class="icon">
+                    <h1>© 2025 YourWebsiteName – All Rights Reserved</h1>
+                    <a href="https://www.facebook.com/profile.php?id=1000XXXXXXXXX"><i
+                            class="ri-facebook-box-fill"></i></a>
+                    <a href="https://www.youtube.com/@Vishal5355-facts"><i class="ri-youtube-fill"></i></a>
+                    <a href="https://www.instagram.com/vishalll7321/"><i class="ri-instagram-fill"></i></a>
+                    <a href="https://www.google.com"><i class="ri-google-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- JAVASRIPT  -->
+    <script src="index.js"></script>
+</body>
+
+</html>

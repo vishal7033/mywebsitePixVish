@@ -1,0 +1,338 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.main {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+
+.nav {
+    width: 100%;
+    height: 60px;
+    background-color: rgb(83, 74, 74);
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    position: relative;
+    z-index: 9;
+}
+
+.nav h1 {
+    font-size: 30px;
+    text-transform: capitalize;
+    font-family: sans-serif;
+}
+
+.lnav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.lnav span {
+    font-size: 25px;
+}
+
+.lnav a {
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+}
+
+.rnav {
+    display: flex;
+    align-items: center;
+}
+
+.rnav button {
+    color: white;
+    border: none;
+    background-color: transparent;
+    font-size: 25px;
+}
+
+.hero {
+    width: 250px;
+    /* fixed sidebar jaisa */
+    height: 100%;
+    top: 13%;
+    right: -250px;
+    /* pura bahar chhupa hua */
+    position: fixed;
+    background-color: rgb(119, 136, 157);
+    transition: right 0.5s ease;
+    z-index: 1;
+    /* agar bad mein z-index kam nahi karega to z-index ko 1000 kar dena hai */
+}
+
+.hero h4 {
+    margin-bottom: 50px;
+    text-transform: capitalize;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+}
+
+.hero h4:hover {
+    color: orangered;
+    transition: 0.3s;
+}
+
+form {
+    padding: 20px;
+    background-color: transparent;
+    height: 400px;
+    width: 400px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    left: -40%;
+    position: absolute;
+    z-index: 999;
+    display: none;
+    top: 11%;
+    border: 1px solid white;
+    box-shadow: 1px 4px 20px pink;
+    border-radius: 5px;
+}
+
+form h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px 40px;
+    outline: none;
+    border: 1px solid rgb(32, 218, 197);
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+input[type="submit"] {
+    color: black;
+    text-align: center;
+    background-color: teal;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: darkcyan;
+}
+
+.close-btn {
+    padding: 5px 20px;
+    background-color: crimson;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.section {
+    background-color: rgb(5, 155, 70);
+    width: 35%;
+    height: 90%;
+    padding: 10px;
+    color: white;
+}
+
+.section h3 {
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.section input {
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 9px;
+    outline: none;
+    border: 1px solid white;
+}
+
+.sec {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.signup {
+    width: 500px;
+    background-color: transparent;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    display: none;
+    border: 0.1px solid white;
+    box-shadow: 1px 4px 20px pink;
+    border-radius: 5px;
+}
+
+.signup h2 {
+    text-align: center;
+    text-transform: capitalize;
+    color: white;
+}
+
+.signup input {
+    display: block;
+    padding: 10px;
+    margin-bottom: 15px;
+    outline: none;
+    border-radius: 4px;
+    border: 1px solid green;
+    width: 100%;
+}
+
+#crt {
+    text-align: center;
+}
+
+h6 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+h6 a {
+    color: rgb(2, 142, 202);
+    text-decoration: none;
+}
+
+h6 a:hover {
+    text-decoration: underline;
+}
+
+#searched {
+    padding: 10px;
+}
+
+#searched {
+    font-size: 16px;
+    width: 100%;
+    padding: 15px;
+    border-radius: 5px;
+    outline: none;
+}
+
+#searched h1 {
+    text-align: center;
+    font-weight: 700;
+    font-family: sans-serif;
+    letter-spacing: -1px;
+    text-transform: capitalize;
+}
+
+#upload {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(58, 58, 147);
+    border-radius: 15px;
+    border: 5px dotted rgb(255, 255, 255);
+    flex-direction: column;
+}
+
+#upload img {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+}
+
+.select button {
+    padding: 10px;
+    font-weight: 600;
+}
+
+.select i {
+    font-size: 20px;
+    margin: 5px;
+}
+
+.dark-mode {
+    background-color: black !important;
+    color: white !important;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h4,
+.dark-mode h6,
+.dark-mode p,
+.dark-mode a {
+    color: white !important;
+}
+
+.navbar button {
+    padding: 10px 20px;
+    font-weight: 600;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.container {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.container input[type="submit"] {
+    background-color: rgb(7, 206, 120);
+    width: 100%;
+    padding: 10px;
+    border: none;
+}
+
+.form-box {
+    width: 300px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.2);
+    padding: 10px;
+    position: absolute;
+    border-radius: 10px;
+    top: 80px;
+    display: none;
+}
+
+.form-box input {
+    margin-bottom: 10px;
+    padding: 5px;
+    width: 100%;
+}
+
+.container input[type="submit"]:hover {
+    background-color: rgb(86, 224, 165);
+    transition: 1s;
+    border: none;
+}
+
+.form-box h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
